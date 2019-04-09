@@ -15,7 +15,7 @@
     * Get git for windows
     * Speak to Scrum Master on next tasks 
   * Blocked
-   * Paralyzing fear
+    * Paralyzing fear
 
 * Colin Sperry
   * Last Week
